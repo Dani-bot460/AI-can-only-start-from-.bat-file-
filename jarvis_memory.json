@@ -1,0 +1,65 @@
+{
+  "conversations": [
+    {
+      "role": "user",
+      "text": "Szia Jarvis, hogy vagy?",
+      "at": "2025-11-13T20:00:00Z"
+    },
+    {
+      "role": "jarvis",
+      "text": "Szia! Köszönöm, jól vagyok. Miben segíthetek?",
+      "at": "2025-11-13T20:00:01Z"
+    },
+    {
+      "role": "user",
+      "text": "Mi a Python verzióm?",
+      "at": "2025-11-13T20:01:00Z"
+    },
+    {
+      "role": "jarvis",
+      "text": "A Python verziód 3.13.0.",
+      "at": "2025-11-13T20:01:01Z"
+    },
+    {
+      "role": "user",
+      "text": "Kérlek, tanulj meg néhány köszönési formát!",
+      "at": "2025-11-13T20:02:00Z"
+    },
+    {
+      "role": "jarvis",
+      "text": "Rendben! Készen állok a tanulásra.",
+      "at": "2025-11-13T20:02:01Z"
+    }
+  ],
+  "notes": {
+    "todo": "Integrálni kell a system_info plugin-t és tesztelni.",
+    "reminder": "Ne felejts el telepíteni pyttsx3-t és psutil-t."
+  },
+  "knowledge": [
+    {
+      "pattern": "hello",
+      "response": "Szia! Hogy vagy?",
+      "added_at": "2025-11-13T20:05:00Z"
+    },
+    {
+      "pattern": "hi",
+      "response": "Hello! Miben segíthetek?",
+      "added_at": "2025-11-13T20:05:01Z"
+    },
+    {
+      "pattern": "good morning",
+      "response": "Jó reggelt! Készen állsz a napra?",
+      "added_at": "2025-11-13T20:05:02Z"
+    },
+    {
+      "pattern": "how are you",
+      "response": "Jól vagyok, köszönöm! És te?",
+      "added_at": "2025-11-13T20:05:03Z"
+    },
+    {
+      "pattern": "thanks",
+      "response": "Szívesen!",
+      "added_at": "2025-11-13T20:05:04Z"
+    }
+  ]
+}
